@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ModularApp.Domain/ModularApp.Domain.csproj" />
+    <Project Path="src/ModularApp.Orders/ModularApp.Orders.csproj" />
+    <Project Path="src/ModularApp.Inventory/ModularApp.Inventory.csproj" />
+    <Project Path="src/ModularApp.SqlServer/ModularApp.SqlServer.csproj" />
+    <Project Path="src/ModularApp.WebApi/ModularApp.WebApi.csproj" />
+    <Project Path="src/ModularApp.Common/ModularApp.Common.csproj" />
+  </Folder>
+</Solution>

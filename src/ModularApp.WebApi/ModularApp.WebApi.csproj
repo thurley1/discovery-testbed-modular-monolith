@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../ModularApp.Orders/ModularApp.Orders.csproj" />
+    <ProjectReference Include="../ModularApp.Inventory/ModularApp.Inventory.csproj" />
+    <ProjectReference Include="../ModularApp.SqlServer/ModularApp.SqlServer.csproj" />
+    <ProjectReference Include="../ModularApp.Common/ModularApp.Common.csproj" />
+  </ItemGroup>
+</Project>
